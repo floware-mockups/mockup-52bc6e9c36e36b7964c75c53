@@ -1,0 +1,274 @@
+{
+  "title": "Manutenzione del verde pubblico",
+  "description": "Gestione e monitoraggio delle richieste di cura del verde, organizzate per stato, priorità e quartiere.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "richieste-verde",
+      "title": "Richieste di manutenzione",
+      "description": "Bacheca delle richieste in corso, raggruppate per fase operativa.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "8"
+        },
+        {
+          "label": "Alta priorità",
+          "value": "2"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Numero richiesta",
+        "Quartiere",
+        "Intervento",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "RV-0291",
+          "Lumo Alto",
+          "Potatura alberi",
+          "Alta",
+          "Da valutare"
+        ],
+        [
+          "RV-0292",
+          "Vela Nuova",
+          "Raccolta rami",
+          "Media",
+          "Pianificata"
+        ],
+        [
+          "RV-0293",
+          "Nubi Verdi",
+          "Ripristino aiuola",
+          "Bassa",
+          "In lavorazione"
+        ],
+        [
+          "RV-0294",
+          "Lumo Alto",
+          "Controllo irrigazione",
+          "Media",
+          "Completata"
+        ],
+        [
+          "RV-0295",
+          "Vela Nuova",
+          "Potatura siepe",
+          "Alta",
+          "Da valutare"
+        ],
+        [
+          "RV-0296",
+          "Nubi Verdi",
+          "Rimozione foglie",
+          "Bassa",
+          "Pianificata"
+        ],
+        [
+          "RV-0297",
+          "Lumo Alto",
+          "Sostituzione arbusto",
+          "Media",
+          "In lavorazione"
+        ],
+        [
+          "RV-0298",
+          "Vela Nuova",
+          "Verifica area gioco",
+          "Bassa",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Numero richiesta",
+        "Quartiere",
+        "Intervento",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "interventi-pianificati",
+      "title": "Interventi pianificati",
+      "description": "Attività calendarizzate per quartiere, con priorità e avanzamento operativo.",
+      "metrics": [
+        {
+          "label": "Interventi in programma",
+          "value": "7"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "2"
+        },
+        {
+          "label": "Completati",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero intervento",
+        "Quartiere",
+        "Attività",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "IV-031",
+          "Lumo Alto",
+          "Potatura alberi",
+          "Alta",
+          "Pianificata"
+        ],
+        [
+          "IV-032",
+          "Vela Nuova",
+          "Raccolta rami",
+          "Media",
+          "In lavorazione"
+        ],
+        [
+          "IV-033",
+          "Nubi Verdi",
+          "Ripristino aiuola",
+          "Bassa",
+          "Pianificata"
+        ],
+        [
+          "IV-034",
+          "Lumo Alto",
+          "Controllo irrigazione",
+          "Media",
+          "Completata"
+        ],
+        [
+          "IV-035",
+          "Vela Nuova",
+          "Potatura siepe",
+          "Alta",
+          "Da assegnare"
+        ],
+        [
+          "IV-036",
+          "Nubi Verdi",
+          "Rimozione foglie",
+          "Bassa",
+          "In lavorazione"
+        ],
+        [
+          "IV-037",
+          "Lumo Alto",
+          "Sostituzione arbusto",
+          "Media",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Numero intervento",
+        "Quartiere",
+        "Attività",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "squadre-verde",
+      "title": "Attività delle squadre",
+      "description": "Lavorazioni assegnate alle squadre operative e relativo stato di esecuzione.",
+      "metrics": [
+        {
+          "label": "Attività assegnate",
+          "value": "8"
+        },
+        {
+          "label": "Squadre operative",
+          "value": "3"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Codice attività",
+        "Quartiere",
+        "Lavorazione",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SQ-081",
+          "Lumo Alto",
+          "Potatura alberi",
+          "Alta",
+          "In lavorazione"
+        ],
+        [
+          "SQ-082",
+          "Vela Nuova",
+          "Raccolta rami",
+          "Media",
+          "Da assegnare"
+        ],
+        [
+          "SQ-083",
+          "Nubi Verdi",
+          "Ripristino aiuola",
+          "Bassa",
+          "Pianificata"
+        ],
+        [
+          "SQ-084",
+          "Lumo Alto",
+          "Controllo irrigazione",
+          "Media",
+          "Completata"
+        ],
+        [
+          "SQ-085",
+          "Vela Nuova",
+          "Potatura siepe",
+          "Alta",
+          "In lavorazione"
+        ],
+        [
+          "SQ-086",
+          "Nubi Verdi",
+          "Rimozione foglie",
+          "Bassa",
+          "Da assegnare"
+        ],
+        [
+          "SQ-087",
+          "Lumo Alto",
+          "Sostituzione arbusto",
+          "Media",
+          "Pianificata"
+        ],
+        [
+          "SQ-088",
+          "Vela Nuova",
+          "Verifica area gioco",
+          "Bassa",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Codice attività",
+        "Quartiere",
+        "Lavorazione",
+        "Priorità",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
